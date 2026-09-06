@@ -231,7 +231,7 @@ return [
     ])->toArray(),
 ];
 
-<?php
+
 
 
 return [
